@@ -1,13 +1,13 @@
-# Balance Sheet MVP
+# Balance Sheet Live Test
 
-Tests that the UI overlay parses initial stack sizes from the PokerNow table.
+Tests that the UI overlay injects correctly on a live PokerNow website without any mocked HTML.
 
-## Overlay is visible and populated with parsed players.
+## Overlay is successfully injected and visible on the real PokerNow website.
 
-![Overlay is visible and populated with parsed players.](./screenshots/000-overlay-rendered.png)
+![Overlay is successfully injected and visible on the real PokerNow website.](./screenshots/000-overlay-injected-live.png)
 
 ### Verifications
 - [x] Overlay exists
-- [x] Alice net is 0
-- [x] Bob stack is 500
+- [x] Overlay shows Balance Sheet header
+- [x] Overlay displays waiting for players
 
