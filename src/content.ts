@@ -52,7 +52,10 @@ function parseNumber(str: string): number {
 function updateBalanceSheet() {
     const playerNodes = document.querySelectorAll('.table-player');
 
-    if (playerNodes.length === 0) return;
+    if (playerNodes.length === 0) {
+        renderTable();
+        return;
+    }
 
     playerNodes.forEach(node => {
         // Attempt to parse names and stacks
@@ -121,5 +124,6 @@ function renderTable() {
     tableContainer.innerHTML = html;
 }
 
-// Update every 2 seconds
+// Update immediately then every 2 seconds
+updateBalanceSheet();
 setInterval(updateBalanceSheet, 2000);

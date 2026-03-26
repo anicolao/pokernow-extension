@@ -5,12 +5,14 @@
   "scripts": {
     "build": "webpack --mode production",
     "dev": "webpack --mode development --watch",
-    "test:e2e": "CI=1 playwright test"
+    "test:e2e": "CI=1 playwright test",
+    "prepare": "husky"
   },
   "devDependencies": {
     "@playwright/test": "^1.42.0",
     "@types/chrome": "^0.0.260",
     "copy-webpack-plugin": "^12.0.2",
+    "husky": "^9.1.7",
     "ts-loader": "^9.5.1",
     "typescript": "^5.3.3",
     "webpack": "^5.90.3",
