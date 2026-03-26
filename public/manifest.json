@@ -1,0 +1,41 @@
+{
+    "manifest_version": 3,
+    "name": "PokerNow Assistant",
+    "version": "1.0",
+    "description": "HUD, accounting, and hand histories for PokerNow.",
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "*://*.pokernow.club/*",
+        "*://*.pokernow.com/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.pokernow.club/*",
+                "*://*.pokernow.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "inject.js"
+            ],
+            "matches": [
+                "*://*.pokernow.club/*",
+                "*://*.pokernow.com/*"
+            ]
+        }
+    ]
+}
